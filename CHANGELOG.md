@@ -5,6 +5,8 @@ The full notes of every release up to 0.4.0 are in the [changelog archive](docs/
 
 ## Unreleased
 
+- The [rowing example](examples/plugins/rowing/) estimates opening strokes per minute from a fixed side view
+  of a rowing machine and passes the measurement to film review.
 - Install routes for more agents: a Codex plugin marketplace file (`.agents/plugins/marketplace.json`, so
   `codex plugin marketplace add mariusCNN/sports-video-coach` works) and a Cursor plugin manifest
   (`.cursor-plugin/plugin.json`, for the Cursor Marketplace). The Gemini CLI extension is now tested: it installs
